@@ -1,0 +1,1 @@
+como detectar que cuando hago click cambia la imagen
